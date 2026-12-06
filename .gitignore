@@ -8,3 +8,4 @@ content_pages.py
 assets/img/_f*.png
 assets/img/_frame_test.png
 _blog/
+home_juice.py
