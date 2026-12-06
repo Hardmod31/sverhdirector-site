@@ -1535,3 +1535,19 @@ body:not(.home) .cta .btn--ghost {
 }
 body:not(.home) .cta .btn--light:hover,
 body:not(.home) .cta .btn--ghost:hover { background: var(--paper); color: var(--ink); }
+
+
+/* Ховер аккордеона программы: фон должен заливаться, как в макете */
+body.home .chapter__trigger:hover {
+  background-color: var(--forest-mid);
+  border-color: var(--forest-mid);
+}
+body.home .chapter__trigger:hover .chapter__num { color: var(--gold-light); }
+body.home .chapter__trigger:hover .chapter__title,
+body.home .chapter__trigger:hover .chapter__summary { color: var(--paper); }
+body.home .chapter__trigger:hover .chapter__chevron { color: var(--gold-light); }
+
+
+/* Текст открытой панели главы — тёмный на светлой подложке */
+body.home .chapter__panel-content,
+body.home .chapter__panel-content p { color: var(--ink); }

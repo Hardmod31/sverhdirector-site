@@ -1,0 +1,34 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css"></head>
+<body class="home"><div class="container" style="padding:40px"><div class="chapter is-open" role="listitem">
+            <button type="button" class="chapter__trigger" aria-expanded="true" aria-controls="ch-panel-01" id="ch-btn-01">
+              <img src="/assets/img/juice/1.jpg" alt="Глава 01: зелёный росток в светлом горшке" width="64" height="64" class="chapter__thumb" data-img="1" loading="lazy">
+              <span class="chapter__num">01</span>
+              <span class="chapter__title">От идеи к системе</span>
+              <span class="chapter__summary">Как превратить смутную идею в проверяемую гипотезу. Чек-лист из 12 вопросов до вложений.</span>
+              <svg class="chapter__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="chapter__panel" id="ch-panel-01" role="region" aria-labelledby="ch-btn-01">
+              <div class="chapter__panel-inner">
+                <div class="chapter__panel-content">
+                  Сначала вы отвечаете на 12 вопросов о своей идее. Как превратить смутную идею в проверяемую гипотезу. Чек-лист из 12 вопросов, которые собственник обязан задать себе до вложений. Формат «одной страницы».
+                </div>
+              </div>
+            </div>
+          </div>
+
+          
+</div>
+<script>
+setTimeout(function(){
+  var out = {};
+  [["trigger",".chapter__trigger"],["title",".chapter__title"],["summary",".chapter__summary"],["panel",".chapter__panel-content"],["p",".chapter__panel-content p"]].forEach(function(x){
+    var el = document.querySelector(x[1]);
+    if(!el){out[x[0]]="none";return;}
+    var cs = getComputedStyle(el);
+    out[x[0]] = cs.color + " | bg " + cs.backgroundColor;
+  });
+  document.body.setAttribute("data-debug", JSON.stringify(out));
+}, 1500);
+</script></body></html>
